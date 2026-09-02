@@ -74,34 +74,7 @@ The project includes:
 
 
 The SQL analysis focuses on practical business questions, including:
-
-
-### 👥 Customer Analysis
-
-* Which customers place the most orders?
-* What are the purchasing patterns of customers?
-* Which customers contribute more to overall sales?
-* How does customer activity vary across different segments?
-
-### 📦 Order & Sales Analysis
-
-* What is the total sales value?
-* How many orders are placed?
-* What are the most popular order categories?
-* Which periods show higher sales activity?
-
-### ⭐ Customer Satisfaction
-
-* Which products receive better reviews?
-* What is the average customer rating?
-* Are highly purchased products also highly rated?
-
-### 🏭 Supplier & Inventory Analysis
-
-* Which suppliers provide the most products?
-* Which products have higher demand?
-* How can inventory levels be aligned with customer demand?
-
+ 
 ---
 
 ## 📈 Power BI Dashboard
@@ -159,7 +132,7 @@ The analysis helps in:
 * Understanding customer purchasing behavior
 * Monitoring inventory requirements
 * Evaluating customer satisfaction
-* Supporting data-driven business decisions
+* Supporting data-driven business decision
 
 ---
 
@@ -185,8 +158,3 @@ Amazon Fresh Sales Analysis
 
 ---
 
-## ⭐ Conclusion
-
-The Amazon Fresh Sales Analysis project demonstrates the complete process of building a relational database, analyzing business data using SQL, and presenting the results through Power BI.
-
-By combining database management, SQL analysis, and business intelligence, the project provides a practical approach to understanding **sales, customers, products, suppliers, inventory, and customer satisfaction**. The resulting insights can help businesses identify opportunities, improve operations, and make better data-driven decisions.
